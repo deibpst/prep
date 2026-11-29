@@ -1,0 +1,12 @@
+# Tests for problem 024. Run inside this folder: python3 check.py
+import os, sys
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+from _checker import check_script
+
+check_script(
+    cases=[
+        ('', "765\n<class 'int'>\n382.5"),
+    ],
+    must=[('uses +=', ['+='])],
+)
