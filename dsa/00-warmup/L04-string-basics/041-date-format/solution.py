@@ -1,0 +1,5 @@
+date = input()
+splitted = date.split("/")
+woslashes = date.replace("/", "-")
+print(woslashes)
+print(splitted[0])
